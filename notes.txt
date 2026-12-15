@@ -1,3 +1,23 @@
-Hello guys
+> git 
+> git -v
 
-i have done something
+> git status
+
+> git init
+
+> git add <file-name> / .
+
+> git commit -m "commit message"
+
+> git log
+> git log --oneline
+
+> git branch
+> git branch -M <branch-name>
+
+> git remote -v
+
+> git remote add origin <repo-link>
+
+> git push -u origin main
+> git push
